@@ -16,3 +16,5 @@ vim.api.nvim_create_autocmd({ "BufRead", "BufNewFile" }, {
     vim.bo.filetype = "htmldjango"
   end,
 })
+
+vim.treesitter.language.register("html", "htmldjango")
